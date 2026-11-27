@@ -1,0 +1,14 @@
+D:\MyApps\Chronos\bin\Release\net8.0-windows\win-x64\Chronos.exe
+D:\MyApps\Chronos\bin\Release\net8.0-windows\win-x64\Chronos.deps.json
+D:\MyApps\Chronos\bin\Release\net8.0-windows\win-x64\Chronos.runtimeconfig.json
+D:\MyApps\Chronos\bin\Release\net8.0-windows\win-x64\Chronos.dll
+D:\MyApps\Chronos\bin\Release\net8.0-windows\win-x64\Chronos.pdb
+D:\MyApps\Chronos\obj\Release\net8.0-windows\win-x64\Chronos.GeneratedMSBuildEditorConfig.editorconfig
+D:\MyApps\Chronos\obj\Release\net8.0-windows\win-x64\Chronos.AssemblyInfoInputs.cache
+D:\MyApps\Chronos\obj\Release\net8.0-windows\win-x64\Chronos.AssemblyInfo.cs
+D:\MyApps\Chronos\obj\Release\net8.0-windows\win-x64\Chronos.csproj.CoreCompileInputs.cache
+D:\MyApps\Chronos\obj\Release\net8.0-windows\win-x64\Chronos.dll
+D:\MyApps\Chronos\obj\Release\net8.0-windows\win-x64\refint\Chronos.dll
+D:\MyApps\Chronos\obj\Release\net8.0-windows\win-x64\Chronos.pdb
+D:\MyApps\Chronos\obj\Release\net8.0-windows\win-x64\Chronos.genruntimeconfig.cache
+D:\MyApps\Chronos\obj\Release\net8.0-windows\win-x64\ref\Chronos.dll
